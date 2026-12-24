@@ -234,9 +234,7 @@ Copyright (c) 2026 Fayyaza Ghania Jaanaan Aziz
 All Rights Reserved.
 
 This software and its source code are the intellectual property of
-Fayyaza Aghania and are protected under Indonesian copyright law
-(Hak Kekayaan Intelektual / HKI) as registered with DJKI
-(Direktorat Jenderal Kekayaan Intelektual).
+Fayyaza ghania.
 
 BOUND Smart Door is part of the BOUND Ecosystem
 (Boundary-Oriented Unified Notation for Deterministic Systems).
